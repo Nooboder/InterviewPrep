@@ -37,3 +37,32 @@ function areStringsReversed(str1, str2) {
 
 console.log(areStringsReversed("hello", "olleh")); // true
 console.log(areStringsReversed("hello", "world")); // false
+
+
+//Merge two strings alternatively
+
+
+// str1 = "abc";
+// str2 = "123";
+
+// We want:
+
+// a1b2c3
+// Code
+function mergeStrings(str1, str2) {
+  let result = "";
+
+  let maxLength = Math.max(str1.length, str2.length);
+
+  for (let i = 0; i < maxLength; i++) {
+    if (i < str1.length) {
+      result += str1[i];
+    }
+
+    if (i < str2.length) {
+      result += str2[i];
+    }
+  }
+
+  return result;
+}
