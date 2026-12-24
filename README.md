@@ -47,6 +47,10 @@ I have recenty started adding list of coding question here which I was asked in 
 "[Get Coding Question for Interview here ](Coding_questions_for_practice.md)"  </br>
 "[Get Coding Question and solution for Interview here](Coding_question_and_solution.md)" 
 
+## Python & FastAPI Interview Preparation
+
+For a separate Python backend preparation track (beginner to advanced Python, DSA/coding practice, interview questions, and FastAPI), see [Python-Interview-Prep](Python-Interview-Prep/).
+
 ##
 **Contribute and Grow Together!**
 
